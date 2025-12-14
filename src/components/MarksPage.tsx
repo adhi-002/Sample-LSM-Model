@@ -30,11 +30,11 @@ const mockStudentMarks: Mark[] = [
 ];
 
 const mockTeacherMarks: StudentMarks[] = [
-  { studentId: '1', studentName: 'Alex Johnson', subject: 'Mathematics', score: 85, totalMarks: 100, grade: 'A' },
-  { studentId: '2', studentName: 'Sarah Williams', subject: 'Mathematics', score: 92, totalMarks: 100, grade: 'A+' },
-  { studentId: '3', studentName: 'Michael Brown', subject: 'Mathematics', score: 76, totalMarks: 100, grade: 'B+' },
-  { studentId: '4', studentName: 'Emma Davis', subject: 'Mathematics', score: 88, totalMarks: 100, grade: 'A' },
-  { studentId: '5', studentName: 'James Wilson', subject: 'Mathematics', score: 94, totalMarks: 100, grade: 'A+' },
+  { studentId: '1', studentName: 'Rohit', subject: 'Mathematics', score: 85, totalMarks: 100, grade: 'A' },
+  { studentId: '2', studentName: 'Raj', subject: 'Mathematics', score: 92, totalMarks: 100, grade: 'A+' },
+  { studentId: '3', studentName: 'Suresh', subject: 'Mathematics', score: 76, totalMarks: 100, grade: 'B+' },
+  { studentId: '4', studentName: 'Vinay', subject: 'Mathematics', score: 88, totalMarks: 100, grade: 'A' },
+  { studentId: '5', studentName: 'Darshan', subject: 'Mathematics', score: 94, totalMarks: 100, grade: 'A+' },
 ];
 
 interface MarksPageProps {

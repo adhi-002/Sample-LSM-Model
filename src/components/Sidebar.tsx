@@ -54,16 +54,6 @@ export default function Sidebar({ currentPage, onPageChange, userRole }: Sidebar
           })}
         </ul>
       </nav>
-
-      <div className="p-4 border-t border-gray-200">
-        <div className="bg-gradient-to-br from-indigo-500 to-purple-600 rounded-lg p-4 text-white">
-          <p className="mb-2">Need Help?</p>
-          <p className="text-indigo-100 mb-3">Contact your administrator for support</p>
-          <button className="w-full bg-white text-indigo-600 py-2 rounded-lg hover:bg-indigo-50 transition">
-            Get Support
-          </button>
-        </div>
-      </div>
     </aside>
   );
 }

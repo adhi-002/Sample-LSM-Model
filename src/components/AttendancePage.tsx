@@ -28,11 +28,11 @@ const mockStudentAttendance: AttendanceRecord[] = [
 ];
 
 const mockTeacherAttendance: StudentAttendance[] = [
-  { studentId: '1', studentName: 'Alex Johnson', date: '2024-12-14', subject: 'Mathematics', status: 'present' },
-  { studentId: '2', studentName: 'Sarah Williams', date: '2024-12-14', subject: 'Mathematics', status: 'present' },
-  { studentId: '3', studentName: 'Michael Brown', date: '2024-12-14', subject: 'Mathematics', status: 'late' },
-  { studentId: '4', studentName: 'Emma Davis', date: '2024-12-14', subject: 'Mathematics', status: 'absent' },
-  { studentId: '5', studentName: 'James Wilson', date: '2024-12-14', subject: 'Mathematics', status: 'present' },
+  { studentId: '1', studentName: 'Rohit', date: '2024-12-14', subject: 'Mathematics', status: 'present' },
+  { studentId: '2', studentName: 'Raj', date: '2024-12-14', subject: 'Mathematics', status: 'present' },
+  { studentId: '3', studentName: 'Suresh', date: '2024-12-14', subject: 'Mathematics', status: 'late' },
+  { studentId: '4', studentName: 'Vinay', date: '2024-12-14', subject: 'Mathematics', status: 'absent' },
+  { studentId: '5', studentName: 'Darshan', date: '2024-12-14', subject: 'Mathematics', status: 'present' },
 ];
 
 interface AttendancePageProps {

@@ -10,21 +10,21 @@ interface LoginPageProps {
 const mockUsers = {
   'student@school.com': {
     id: '1',
-    name: 'Alex Johnson',
+    name: 'Rohit',
     email: 'student@school.com',
     role: 'student' as UserRole,
     isSubscribed: true,
   },
   'student2@school.com': {
     id: '2',
-    name: 'Sarah Williams',
+    name: 'Raj',
     email: 'student2@school.com',
     role: 'student' as UserRole,
     isSubscribed: false,
   },
   'teacher@school.com': {
     id: '3',
-    name: 'Dr. Emily Chen',
+    name: 'Mr. Sharma',
     email: 'teacher@school.com',
     role: 'teacher' as UserRole,
   },
